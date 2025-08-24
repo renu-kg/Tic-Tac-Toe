@@ -40,3 +40,16 @@ Play against a friend in this classic 3x3 grid game!
 git clone https://github.com/renu-kg/Tic-Tac-Toe.git
 
 # Open index.html in your browser
+```
+
+## 🧑‍💻 JavaScript Concepts Used
+
+This project showcases some **core JavaScript programming concepts**:
+
+### 🎯 Event Listeners
+Used to detect clicks on each cell of the Tic Tac Toe board.
+```js
+cells.forEach(cell => {
+  cell.addEventListener("click", handleClick);
+});
+```
